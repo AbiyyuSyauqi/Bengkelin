@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.bat text eol=crlf
+*.md text eol=lf
+*.txt text eol=lf
+*.obj -text
+*.mtl -text
+*.jpg binary
+*.png binary

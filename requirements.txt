@@ -1,0 +1,5 @@
+customtkinter==5.2.2
+Pillow>=10.0
+moderngl>=5.12,<6
+numpy>=1.26,<3
+pywin32>=311; sys_platform == "win32"
