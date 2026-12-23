@@ -2,6 +2,13 @@
 
 Aplikasi desktop untuk mengelola pelanggan, kendaraan, order servis, persediaan, pembayaran dan perawatan bengkel.
 
+## Demo siap dicoba di Windows
+
+1. Klik **Code → Download ZIP** di halaman GitHub, ekstrak folder proyek lalu pastikan Python 3.10 atau lebih baru sudah terpasang.
+2. Klik dua kali `demo.bat`. Jika ini pembukaan pertama, launcher menyiapkan lingkungan Python dan memasang dependensi secara otomatis.
+3. Bengkelin menggunakan data contoh tersendiri di `data/sample-v2.db`. Database bengkel utama tidak dipakai dalam mode demo.
+4. Showroom Avanza terbuka penuh. Klik **Bengkelin** atau **Buka ruang kerja** untuk melihat dashboard dan mencoba fitur aplikasi.
+
 ## Kelompok 7
 
 | Anggota | NIM | Jobdesk |
@@ -12,7 +19,7 @@ Aplikasi desktop untuk mengelola pelanggan, kendaraan, order servis, persediaan,
 
 ## Menjalankan
 
-Gunakan Python 3.10 atau lebih baru. Di Windows, buka `run.bat`. Saat pertama dibuka, launcher membuat lingkungan Python lokal dan memasang dependensi. Untuk memasang dependensi secara manual, jalankan `setup.bat`. Saat membagikan proyek, keluarkan folder `.venv` dari ZIP agar penerima memakai instalasi Python di komputernya sendiri. Dari terminal, jalankan perintah berikut dari folder Bengkelin.
+Gunakan Python 3.10 atau lebih baru. Untuk demo berbasis data contoh, buka `demo.bat`. Untuk mulai dengan database utama yang kosong, buka `run.bat`. Kedua launcher menyiapkan lingkungan Python lokal dan memasang dependensi pada pembukaan pertama. Untuk pemasangan manual, jalankan `setup.bat`. Saat membagikan proyek, keluarkan folder `.venv` dari ZIP agar penerima memakai instalasi Python di komputernya sendiri. Dari terminal, jalankan perintah berikut dari folder Bengkelin.
 
 ```powershell
 python -m pip install -r requirements.txt
